@@ -1,0 +1,19 @@
+{
+    "name": "diplomado/modulo10",
+    "description": "Proyecto de seguridad web con PHP",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Diplomado\\Modulo10\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "JuanPabloHernandezLozano"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}
